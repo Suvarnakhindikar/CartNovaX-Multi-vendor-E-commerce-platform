@@ -14,7 +14,7 @@ orderRouter.get(
   expressAsyncHandler(async (req, res) => {
     const orders = await Order.find().populate('user', 'name');
     res.send(orders);
-  })
+  }),
 );
 
 orderRouter.post(
@@ -34,7 +34,7 @@ orderRouter.post(
 
     const order = await newOrder.save();
     res.status(201).send({ message: 'New Order Created', order });
-  })
+  }),
 );
 
 orderRouter.get(
@@ -78,7 +78,7 @@ orderRouter.get(
       },
     ]);
     res.send({ users, orders, dailyOrders, productCategories });
-  })
+  }),
 );
 
 orderRouter.get(
@@ -87,7 +87,7 @@ orderRouter.get(
   expressAsyncHandler(async (req, res) => {
     const orders = await Order.find({ user: req.user._id });
     res.send(orders);
-  })
+  }),
 );
 
 orderRouter.get(
@@ -100,7 +100,7 @@ orderRouter.get(
     } else {
       res.status(404).send({ message: 'Order Not Found' });
     }
-  })
+  }),
 );
 
 orderRouter.put(
@@ -116,7 +116,7 @@ orderRouter.put(
     } else {
       res.status(404).send({ message: 'Order Not Found' });
     }
-  })
+  }),
 );
 
 orderRouter.put(
@@ -125,7 +125,7 @@ orderRouter.put(
   expressAsyncHandler(async (req, res) => {
     const order = await Order.findById(req.params.id).populate(
       'user',
-      'email name'
+      'email name',
     );
     if (order) {
       order.isPaid = true;
@@ -142,7 +142,7 @@ orderRouter.put(
         .messages()
         .send(
           {
-            from: 'Amazona <amazona@mg.yourdomain.com>',
+            from: 'CartNovaX <CartNovaX@mg.yourdomain.com>',
             to: `${order.user.name} <${order.user.email}>`,
             subject: `New order ${order._id}`,
             html: payOrderEmailTemplate(order),
@@ -153,14 +153,14 @@ orderRouter.put(
             } else {
               console.log(body);
             }
-          }
+          },
         );
 
       res.send({ message: 'Order Paid', order: updatedOrder });
     } else {
       res.status(404).send({ message: 'Order Not Found' });
     }
-  })
+  }),
 );
 
 orderRouter.delete(
@@ -175,7 +175,7 @@ orderRouter.delete(
     } else {
       res.status(404).send({ message: 'Order Not Found' });
     }
-  })
+  }),
 );
 
 export default orderRouter;

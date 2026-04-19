@@ -14,7 +14,7 @@ userRouter.get(
   expressAsyncHandler(async (req, res) => {
     const users = await User.find({});
     res.send(users);
-  })
+  }),
 );
 
 userRouter.get(
@@ -28,7 +28,7 @@ userRouter.get(
     } else {
       res.status(404).send({ message: 'User Not Found' });
     }
-  })
+  }),
 );
 
 userRouter.put(
@@ -54,7 +54,7 @@ userRouter.put(
     } else {
       res.status(404).send({ message: 'User not found' });
     }
-  })
+  }),
 );
 
 userRouter.post(
@@ -76,7 +76,7 @@ userRouter.post(
         .messages()
         .send(
           {
-            from: 'Amazona <me@mg.yourdomain.com>',
+            from: 'CartNovaX <me@mg.yourdomain.com>',
             to: `${user.name} <${user.email}>`,
             subject: `Reset Password`,
             html: ` 
@@ -87,13 +87,13 @@ userRouter.post(
           (error, body) => {
             console.log(error);
             console.log(body);
-          }
+          },
         );
       res.send({ message: 'We sent reset password link to your email.' });
     } else {
       res.status(404).send({ message: 'User not found' });
     }
-  })
+  }),
 );
 
 userRouter.post(
@@ -117,7 +117,7 @@ userRouter.post(
         }
       }
     });
-  })
+  }),
 );
 
 userRouter.put(
@@ -135,7 +135,7 @@ userRouter.put(
     } else {
       res.status(404).send({ message: 'User Not Found' });
     }
-  })
+  }),
 );
 
 userRouter.delete(
@@ -154,7 +154,7 @@ userRouter.delete(
     } else {
       res.status(404).send({ message: 'User Not Found' });
     }
-  })
+  }),
 );
 userRouter.post(
   '/signin',
@@ -173,7 +173,7 @@ userRouter.post(
       }
     }
     res.status(401).send({ message: 'Invalid email or password' });
-  })
+  }),
 );
 
 userRouter.post(
@@ -192,7 +192,7 @@ userRouter.post(
       isAdmin: user.isAdmin,
       token: generateToken(user),
     });
-  })
+  }),
 );
 
 export default userRouter;

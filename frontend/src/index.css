@@ -125,3 +125,10 @@ main {
 button.thumbnail {
   padding: 0;
 }
+/* Product image container ko fix karne ke liye */
+.card img {
+  width: 80%;
+  height: 200px; /* Aap apni pasand ke hisaab se height set kar sakte hain */
+  object-fit: cover; /* Ye image ko bina stretch kiye box mein fit karega */
+  object-position: center;
+}

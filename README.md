@@ -1,19 +1,12 @@
-# MERN AMAZONA
+# CartNovaX Multi vender E-commerce platform
 
-![amazona](/frontend/public/images/amazona.jpg)
-
-# React Tutorial - Build ECommerce in 6 Hours [2022]
-
-Welcome to my React and Node tutorial to build a fully-functional e-commerce website exactly like amazon. Open your code editor and follow me for the next hours to build an e-commerce website using MERN stack (MongoDB, ExpressJS, React and Node.JS).
-
-Watch it on Youtube:
-[https://www.youtube.com/watch?v=CDtPMR5y0QU](https://www.youtube.com/watch?v=CDtPMR5y0QU)
+![CartNovaX](/frontend/public/images/CartNovaX.jpg)
 
 ## Demo Website
 
-- 👉 Render : [https://amazona.onrender.com](https://amazona.onrender.com)
+- 👉 Render : [https://CartNovaX.onrender.com](https://CartNovaX.onrender.com)
 
-## You Will Learn
+## We have Learn
 
 - HTML5 and CSS3: Semantic Elements, CSS Grid, Flexbox
 - React: Components, Props, Events, Hooks, Router, Axios
@@ -28,8 +21,8 @@ Watch it on Youtube:
 ### 1. Clone repo
 
 ```
-$ git clone git@github.com:basir/mern-amazona.git
-$ cd mern-amazona
+$ git clone git@github.com:/mern-CartNovaX.git
+$ cd mern-CartNovaX
 ```
 
 ### 2. Create .env File
@@ -40,7 +33,7 @@ $ cd mern-amazona
 
 - Local MongoDB
   - Install it from [here](https://www.mongodb.com/try/download/community)
-  - In .env file update MONGODB_URI=mongodb://localhost/amazona
+  - In .env file update MONGODB_URI=mongodb://localhost/CartNovaX
 - OR Atlas Cloud MongoDB
   - Create database at [https://cloud.mongodb.com](https://cloud.mongodb.com)
   - In .env file update MONGODB_URI=mongodb+srv://your-db-connection
@@ -64,7 +57,7 @@ $ npm start
 
 ### 6. Seed Users and Products
 
-- Run this on browser: http://localhost:5000/api/seed
+- Run this on browser: http://localhost:4000/api/seed
 - It returns admin email and password and 6 sample products
 
 ### 7. Admin Login
@@ -74,7 +67,7 @@ $ npm start
 
 ## Support
 
-- Contact Instructor: [Basir](mailto:basir.jafarzadeh@gmail.com)
+- Contact Instructor: [Suvarna](mailto:suvarnakhindikar2@gmail.com)
 
 # Lessons
 
